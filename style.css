@@ -1,0 +1,76 @@
+html, body{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+    background-color: cornflowerblue;
+    border-radius: 10px;
+}
+
+#box3{
+        width: 200px;
+    height: 200px;
+    margin: 10px;
+    background-color: rgb(168, 130, 99);
+}
+
+#buttonblue{
+    width: 150px;
+    height: 50px;
+    margin: 40px;
+    padding: 10px;
+    font-size: large;
+    background-color: rgb(73, 102, 130);
+    color: beige;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#buttonblue:hover{
+    background-color: rgb(23, 23, 92);
+}
+
+#buttongreen{
+    width: 150px;
+    height: 50px;
+    margin: 40px;
+    padding: 10px;
+    font-size: large;
+    background-color: rgb(255, 255, 255);
+    color: rgb(52, 139, 91);
+    border: 2px solid rgb(52, 139, 91);
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+#buttongreen:hover{
+    background-color: rgb(52, 139, 91);
+    color: white;
+    border: none;
+}
+
+#buttonred{
+
+width: 150px;
+    height: 50px;
+    margin: 40px;
+    padding: 10px;
+    font-size: large;
+    background-color: rgb(193, 63, 63);
+    color: rgb(252, 255, 253);
+    border: 2px solid rgb(98, 23, 9);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#buttonred:hover{
+    background-color:rgb(99, 14, 14) ;
+}
